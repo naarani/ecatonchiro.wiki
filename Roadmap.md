@@ -1,4 +1,4 @@
-# ROADMAP
+
 1. [DONE] run legacy test (kargo and kubeadm install with servers provisioned on digitalocean)
 1. fix gradle build
 1. setup new directory structure [[workspace|directory structure]]
