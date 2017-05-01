@@ -1,4 +1,4 @@
-# Create a token inside digitalocean
+# Create a token inside DigitalOcean
 
 1. [Create an account or simply login](https://m.do.co/c/12141590c48e). _P.S. This link set a referral._
 
