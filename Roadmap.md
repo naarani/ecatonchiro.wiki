@@ -12,4 +12,5 @@
 
 ### undefined
 * support vaults
+* support json
 * support ansible yaml format
