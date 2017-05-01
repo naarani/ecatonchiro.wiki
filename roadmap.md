@@ -8,3 +8,8 @@
 1. 1. remote install ansible
 1. 1. remote install ansible, on provisioned server from digitalocean with a sudo user just created
 1. migrate kubeadm legacy install and kargo legacy install to new struture
+
+
+undefined
+* support vaults
+* support ansible yaml format
