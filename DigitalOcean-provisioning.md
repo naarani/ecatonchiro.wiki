@@ -22,6 +22,6 @@ syntax:
 
 1. execute 
 
-    java -jar selenev -wk:workspace examples/digitalocean/provisionServer.yaml
+    java -jar selenev -wk:workspace/staging examples/digitalocean/provisionServer.yaml
 
 
