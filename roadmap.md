@@ -1,5 +1,6 @@
 # ROADMAP
-1. run legacy test (kargo and kubeadm install with servers provisioned on digitalocean)
+1. [DONE] run legacy test (kargo and kubeadm install with servers provisioned on digitalocean)
+1. fix gradle build
 1. setup new directory structure
 1. add new basic examples 
 1. 1. user with sudo creation
