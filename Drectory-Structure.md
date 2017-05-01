@@ -6,7 +6,7 @@ workspace/
 
       hosts                # inventory file for staging environment like ansible
 
-      hostdata/            # server descriptions [created while provisiong server from DO/other]
+      hostdata/            # provisioned servers descriptions
 
       group_vars/
 
