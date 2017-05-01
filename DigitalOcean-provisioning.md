@@ -10,3 +10,18 @@
 
 # Save the token inside the var yaml file
 
+the token should be save in _workspace/staging/group_vars/digitalocean.yaml_
+
+syntax:
+
+    digitaloceanToken: _insertTokenHere_
+
+# Run Selene V digitalocean example
+
+1. build Selene V
+
+1. execute 
+
+    java -jar selenev -wk workspace examples/digitalocean/provisionServer.yaml
+
+
