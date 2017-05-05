@@ -27,9 +27,8 @@ use gradle
 
 the example file is 'examples/digitalocean/provisionServer.yaml'
 
-         - name: provision server
-
-           provisionDigitalOcean: --nr 2 --region fra1 --distro fra1/centos-7-x64 --hardware 2gb"
+    - name: provision server
+      provisionDigitalOcean: --nr 2 --region fra1 --distro fra1/centos-7-x64 --hardware 2gb"
 
 _nr_ is the number of server requested
 
