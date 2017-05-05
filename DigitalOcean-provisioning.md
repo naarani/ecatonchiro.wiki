@@ -21,7 +21,11 @@ syntax:
 
 ### build Selene V
 
-use gradle
+use gradle, to build the project run:
+
+gradle --task jarWithLib
+
+it will create in the build/libs/ directory the main jar runnable with all the needed jars in the directory lib
 
 ### change/check provisionig options 
 
@@ -43,3 +47,20 @@ _hardware_ refers to droplet dimension from digitalocean available options
     java -jar selenev --wk workspace/staging examples/digitalocean/provisionServer.yaml
 
 
+### results
+
+* a private directory will be create where you'll find:
+
+* * a usermodel.yaml file with root username, root password and root ssh key (base64 format)
+
+this one will be created/used only during provisioning tasks
+
+* * a digitalocean.yaml file with your user and token (you created it before running all)
+
+* * a user directory with user ssh key private and public :
+
+* * * key_username       // private key, the first will be key_root
+
+* * * key_username.pub   // public key, the first will be key_root.pub
+
+this files will be created for each new user
