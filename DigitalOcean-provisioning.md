@@ -10,7 +10,7 @@
 
 # Save the token inside the var yaml file
 
-the token should be save in _workspace/staging/group_vars/digitalocean.yaml_
+the token should be save in _private/digitalocean.yaml_
 
 syntax:
 
