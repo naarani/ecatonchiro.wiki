@@ -69,17 +69,26 @@ this files will be created for each new user
 
 * * an _hostdata_ directory with one file for each server created like this one:
 
-
     id: '4823xx'
+
     location: Frankfurt 1
+
     hostname: SELV-23434sdfd-0
+
     ip.public: 207.154.216.xxx
+
     ip.private: 10.11.20.xxx
+
     os: CentOS
+
     osfamily: CENTOS
+
     imageId: fra1/centos-7-x64
+
     type: NODE
+
     tags: '[]'
+
     hardware: '{id=2gb, providerId=2gb, name=2gb, processors=[{cores=2.0, speed=2.0}], ram=2048, volumes=[{type=LOCAL, size=40.0, bootDevice=false, durable=false}], supportsImage=Predicates.alwaysTrue(), userMetadata={costPerHour=0.02976,
    costPerMonth=20.0}}'
 
