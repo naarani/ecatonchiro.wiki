@@ -21,9 +21,11 @@ syntax:
 
 ### build Selene V
 
-use gradle, to build the project run:
+use gradle to build the project:
 
-gradle --task jarWithLib
+    $ git clone https://github.com/naarani/selenev.git
+    $ cd selenev
+    $ gradle --task jarWithLib
 
 it will create in the build/libs/ directory the main jar runnable with all the needed jars in the directory lib
 
