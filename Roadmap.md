@@ -5,7 +5,9 @@
 1. add new basic [[examples|examples]]
 1. 1. [DONW] user with sudo creation
 1. 1. [DONE] provision server from digitalocean
-1. 1. add shell, shell sudo, yum, etc command
+1. 1. [DONE] add shell, shell sudo, yum commands
+1. 1. add service command
+1. 1. implemente somthing like _vars:_ section with _ansible_ssh_pass: xyz_ etc.
 1. 1. remote install ansible
 1. 1. remote install ansible, on provisioned server from digitalocean with a sudo user just created
 1. migrate kubeadm legacy install and kargo legacy install to new struture
