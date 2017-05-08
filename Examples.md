@@ -1,8 +1,8 @@
 * provision servers from digitalocean
 [[provision servers from digitalocean|digitalocean provisioning]]
 
-* create users / when clause sentence / include scripts
-[[examples directory: conditionalServerCreation.yaml|commands: user, when, include]]
+* command list
+[[commands|commands]]
 
 * use shell, sudo, yum
 [[remote install ansible|ansible remote install]]
